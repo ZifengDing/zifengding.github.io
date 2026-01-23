@@ -9,6 +9,7 @@ sort_menu: 2
 ### Talks
 ##### 2025
 - **2025/12/11**: "*Graph Foundation Models - From the Perspective of Language Models*" at the [Tutorial of LoG 2025](https://logconference.org/). \[[Video](https://www.youtube.com/watch?v=nDSIDwQBrok)\]
+- **2025/12/11**: "*The Evolution of Large Language Models and Event Prediction*" at [Chaspark](https://www.chaspark.com/#/home?lang=en). \[[Video (Chinese)](https://www.chaspark.com/#/live/1207088992646688768\]
 - **2025/10/9**: "*Self-Exploring Language Models for Explainable Link Forecasting on Temporal Graphs via Reinforcement Learning*" at the [Temporal Graph Reading Group](https://www.cs.mcgill.ca/~shuang43/rg.html).
 - **2025/08/15**: Invited Talk "*Towards Long-Context Reasoning and Explainability in Dynamic Graphs*" at the [Learning and Reasoning (LARS) Research Group](https://lars-group.github.io/pages/group.html), Tsinghua University, China.
 - **2025/05/02**: Invited Talk "*Large Language Models Can Hallucinate: When, Why, and How to Mitigate*" at the [NLIP Group Seminars Cambridge Computer Laboratory](https://talks.cam.ac.uk/show/index/6401), University of Cambridge in Cambridge, UK.
