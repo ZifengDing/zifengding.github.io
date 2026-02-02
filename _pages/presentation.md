@@ -38,7 +38,7 @@ in Munich, Germany.
 - The Eighth Fact Extraction and VERification ([FEVER](https://fever.ai/workshop.html)) Workshop, co-located with ACL 2025
 
 ### Area Chair
-- ACL Rolling Review Oct, 2025
+- ACL Rolling Review since Oct, 2025
 - Scaling Environments for Agents ([SEA](https://sea-workshop.github.io/)) Workshop, co-located with NeurIPS 2025
 - Temporal Graph Learning ([TGL](https://sites.google.com/view/tgl-workshop-2025/)) Workshop, co-located with KDD 2025
 
@@ -46,7 +46,8 @@ in Munich, Germany.
 - ICLR 2025
 - NeurIPS 2023, 2024, 2025
 - ACL Rolling Review
-- ICML 2023
-- COLM 2025
+- ICML 2023, 2026
+- COLM 2025, 2026
+- CVPR 2026
 - ECML PKDD 2023 2024 2025
 - Journal: TPAMI, TNNLS, Neural Networks
