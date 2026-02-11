@@ -24,9 +24,7 @@ I am a Research Associate (Postdoctoral Researcher) at the [University of Cambri
 
 My current research interests include but are not limited to agentic AI, reasoning with LLMs (in particular temporal reasoning), synthetic data generation, and LLM hallucination detection/mitigation. I also have extensive experience in knowledge representation learning during my PhD, focusing on temporal knowledge graphs and natural language question answering.<br>
 
-Currently I am a Visiting Research Scientist at Eigent AI, trying to find the scaling laws of AI agents with [CAMEL-AI](https://github.com/camel-ai/camel). I wish to be part of our journey towards AGI.
-
-I am <strong>very interested</strong> in supervising talented PhD, master and bachelor students in publishing top-tier papers. <strong>I am currently particularly interested in RL post-training for AI agents, in terms of use cases like future forecasting, memory management and coding.</strong> Feel free to send me an email for enquiry. But please note that scientific research is a gradual and continuous endeavor. I hope you have sufficient effort and patience.<br>   
+I am <strong>very interested</strong> in supervising talented PhD, master and bachelor students in publishing top-tier papers. <strong>I am currently particularly interested in RL post-training for AI agents, in terms of use cases like future forecasting, memory management and coding. I am also building something with much greater impact, grounded in my research. Ideally, I hope the research outcomes can meaningfully contribute to it.</strong> Feel free to send me an email for enquiry. But please note that scientific research is a gradual and continuous endeavor. I hope you have sufficient effort and patience.<br>   
 
 
 
