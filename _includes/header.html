@@ -1,5 +1,6 @@
 <header class="hd">
       <nav class="nv" aria-label="Main">
+        <a href="{{ '/' | relative_url }}"{% if page.url == '/' %} aria-current="page"{% endif %}>Home</a>
         <a href="{{ '/publication/' | relative_url }}"{% if page.url == '/publication/' %} aria-current="page"{% endif %}>Papers</a>
         <a href="{{ '/presentations/' | relative_url }}"{% if page.url == '/presentations/' %} aria-current="page"{% endif %}>Talks</a>
       </nav>
