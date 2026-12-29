@@ -1,0 +1,25 @@
+---
+layout: default
+---
+{%- comment -%} The words come from _pages/about.md {%- endcomment -%}
+<main class="scr">
+  <div class="l">
+    {% include header.html %}
+    <div class="mid">
+      <div class="me"><img src="{{ '/assets/img/zifeng.jpg' | relative_url }}" alt="" width="400" height="400" class="face"><p>{{ site.title }}</p></div>
+      <h1 class="t2">{{ page.headline }}</h1>
+      <div class="two">
+        {%- for r in page.roles %}
+        <div>
+          <p class="p2 ro"><img class="lg" src="{{ r.logo | relative_url }}" alt="">{{ r.role | markdownify | remove: '<p>' | remove: '</p>' | strip }}</p>
+          <p class="p2">{{ r.text }}</p>
+          {%- if r.more %}
+          <p class="p2 in">{{ r.more | markdownify | remove: '<p>' | remove: '</p>' | strip }}</p>
+          {%- endif %}
+        </div>
+        {%- endfor %}
+      </div>
+    </div>
+  </div>
+  <div class="r">{% include globe.html %}</div>
+</main>

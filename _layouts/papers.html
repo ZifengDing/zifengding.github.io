@@ -1,0 +1,23 @@
+---
+layout: page
+---
+{%- comment -%} The papers come from _bibliography/papers.bib, the look of one paper from _layouts/bib.html {%- endcomment -%}
+<div class="bar">
+  <div class="fs" role="group" aria-label="Show papers about">
+    <button type="button" data-f="all" aria-pressed="true">All</button>
+    {%- for t in page.tracks %}
+    <button type="button" data-f="{{ t | downcase }}" aria-pressed="false">{{ t }}</button>
+    {%- endfor %}
+  </div>
+  <a class="u" href="https://scholar.google.com/citations?user={{ site.scholar_userid }}&amp;hl=en">Full list on Google Scholar</a>
+</div>
+{% assign newest = site.time | date: '%Y' | plus: 1 -%}
+{%- for i in (0..40) -%}
+  {%- assign y = newest | minus: i -%}
+  {%- capture papers %}{% bibliography -f papers -q @*[year={{y}},selected=true]* %}{% endcapture -%}
+  {%- if papers contains '<li' %}
+<section class="yr"><h2>{{ y }}</h2>
+{{ papers }}
+</section>
+  {%- endif -%}
+{%- endfor %}

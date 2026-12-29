@@ -1,33 +1,17 @@
 ---
-layout: about
+layout: home
 permalink: /
-title: blank
-subtitle: Postdoc @ University of Cambridge
+title: Zifeng Ding
 
-profile:
-  align: right
-  image: ELLIS_ZifengDing.jpg
-  address: >
-    <p> </p>
-    <p> </p>
-    <p> </p>
-    <p> </p>
-    <p> </p>
-    <p> </p>
+# All words of the home page are here.
+headline: I build models that predict what happens next
 
-news: true
-social: true
-selected_papers: false
+roles:
+  - logo: /assets/img/cambridge.png
+    role: "Postdoc, [University of Cambridge](https://www.cam.ac.uk/)"
+    text: In research, I study reasoning and forecasting across graphs, text and images, and build agents that plan, remember and execute.
+  - logo: /assets/img/mina.png
+    role: "Co‑founder and CTO, [Mina AI](https://mina-ai.co/)"
+    text: "In industry, we build foundation models for supply chains and procurement: from market and commodity intelligence, to the impact on the business, to the action it triggers."
+    more: "Join us as interns: [zifeng@mina-ai.co](mailto:zifeng@mina-ai.co)"
 ---
-
-I am a Research Associate (Postdoctoral Researcher) at the [University of Cambridge](https://www.cam.ac.uk/). Currently, I am working with Prof. [Andreas Vlachos](https://andreasvlachos.github.io/) in the Cambridge NLIP Group. I was a Computer Science PhD at [Ludwig Maximilian University of Munich](https://www.lmu.de/en/), supervised by Prof. [Volker Tresp](https://www.dbs.ifi.lmu.de/~tresp/) and funded by [Siemens AG](https://www.siemens.com/global/en.html). I was also a nominated PhD of the [ELLIS Society](https://ellis.eu/), co-supervised by Prof. [Michael Bronstein](https://www.cs.ox.ac.uk/people/michael.bronstein/). Prior to that, I obtained my MSc degree at the [Technical University of Munich](https://www.tum.de/) and my BEng degree at [East China Normal University](https://english.ecnu.edu.cn/), both in Electrical Engineering. <br>
-
-My current research interests include but are not limited to agentic AI, reasoning with LLMs (in particular temporal reasoning), synthetic data generation, and LLM hallucination detection/mitigation. I also have extensive experience in knowledge representation learning during my PhD, focusing on temporal knowledge graphs and natural language question answering.<br>
-
-I am <strong>very interested</strong> in supervising talented PhD, master and bachelor students in publishing top-tier papers. <strong>I am currently particularly interested in RL post-training for AI agents, in terms of use cases like future forecasting, memory management and coding. I am also building something with much greater impact, grounded in my research. Ideally, I hope the research outcomes can meaningfully contribute to it.</strong> Feel free to send me an email for enquiry. But please note that scientific research is a gradual and continuous endeavor. I hope you have sufficient effort and patience.<br>   
-
-
-
-
-
-

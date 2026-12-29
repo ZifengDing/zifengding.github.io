@@ -1,0 +1,17 @@
+---
+layout: page
+---
+{%- comment -%} The talks and roles come from _pages/presentation.md {%- endcomment -%}
+{%- for y in page.talks %}
+<section class="yr"><h2>{{ y.year }}</h2><ol>
+  {%- for t in y.list %}
+<li><div><h3><span class="t">{{ t.title }}</span></h3><p>{{ t.where | markdownify | remove: '<p>' | remove: '</p>' | strip }}, {{ t.date }}</p></div><p class="v">{% if t.video %}<a class="u" href="{{ t.video }}" aria-label="{{ t.video_label | default: 'Video' }}: {{ t.title | escape }}">{{ t.video_label | default: 'Video' }}</a>{% endif %}</p></li>
+  {%- endfor %}
+</ol></section>
+{%- endfor %}
+<h2 class="big">Community service</h2>
+{%- for s in page.service %}
+<section class="yr sv"><h3 class="lb">{{ s.role }}</h3><ul>
+  {%- for i in s.list %}<li>{{ i | markdownify | remove: '<p>' | remove: '</p>' | strip }}</li>{% endfor -%}
+</ul></section>
+{%- endfor %}
