@@ -1,7 +1,7 @@
 ---
 layout: talks
 permalink: /presentations/
-title: Talks
+title: Talks and service
 description: Talks and community service of Zifeng Ding.
 class: first
 
